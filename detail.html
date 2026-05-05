@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Détails du véhicule - AutoLoc</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header fade-in-up">
+    <div class="brand"><a href="index.html">AutoLoc</a></div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="blog.html">Actualités</a>
+    </nav>
+    <button class="more-toggle" aria-expanded="false" aria-label="Afficher le menu social">
+      <span class="icon">+</span>
+      Plus
+    </button>
+  </header>
+
+  <div class="social-menu" aria-hidden="true">
+    <div class="social-menu__inner">
+      <a href="https://wa.me/212680849898" class="social-link whatsapp" target="_blank" rel="noreferrer" aria-label="WhatsApp"></a>
+      <a href="#" class="social-link snapchat" aria-label="Snapchat"></a>
+      <a href="#" class="social-link instagram" aria-label="Instagram"></a>
+      <a href="#" class="social-link facebook" aria-label="Facebook"></a>
+    </div>
+  </div>
+
+  <main>
+    <section class="section detail-panel fade-in-up delay-1" id="detailSection">
+      <div class="section-head">
+        <p class="section-label">Détails du véhicule</p>
+        <h1 id="detailTitle">Chargement...</h1>
+      </div>
+      <div class="detail-layout">
+        <img id="detailImage" src="https://via.placeholder.com/720x420?text=V%C3%A9hicule" alt="Détail véhicule" />
+        <div class="detail-info">
+          <p id="detailDesc">Description du véhicule.</p>
+          <p class="detail-meta"><strong>Prix :</strong> <span id="detailPrice"></span></p>
+          <p class="detail-meta"><strong>Disponibilité :</strong> <span id="detailStatus"></span></p>
+          <div class="reservation-card">
+            <h2>Réserver ce véhicule</h2>
+            <form id="bookingForm">
+              <label>Nom complet<input type="text" name="name" placeholder="Votre nom" required /></label>
+              <label>Ville<input type="text" name="city" placeholder="Ville de départ" required /></label>
+              <label>Date de départ<input type="date" name="start" required /></label>
+              <label>Date de retour<input type="date" name="end" required /></label>
+              <button type="submit" class="btn btn-primary">Réserver sur WhatsApp</button>
+            </form>
+            <p class="small-note">Votre réservation sera envoyée automatiquement au +2126########.</p>
+          </div>
+        </div>
+      </div>
+      <a class="btn btn-secondary" href="index.html">Retour à l'accueil</a>
+    </section>
+  </main>
+
+  <footer class="site-footer fade-in-up delay-5">
+    <p>© 2026 AutoLoc — Réservation rapide sur WhatsApp.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

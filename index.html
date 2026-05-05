@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Location Auto Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header fade-in-up">
+    <div class="brand">
+      <a href="index.html">AutoLoc</a>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="blog.html">Actualités</a>
+    </nav>
+    <button class="more-toggle" aria-expanded="false" aria-label="Afficher le menu social">
+      <span class="icon">+</span>
+      Plus
+    </button>
+  </header>
+
+  <div class="social-menu" aria-hidden="true">
+    <div class="social-menu__inner">
+      <a href="#" class="social-link whatsapp" target="_blank" rel="noreferrer" aria-label="WhatsApp"></a>
+      <a href="#" class="social-link snapchat" aria-label="Snapchat"></a>
+      <a href="#" class="social-link instagram" aria-label="Instagram"></a>
+      <a href="#" class="social-link facebook" aria-label="Facebook"></a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero__overlay"></div>
+      <video class="hero__video" autoplay muted loop playsinline>
+        <source src="https://cdn.coverr.co/videos/coverr-driving-electric-car-in-mountains-1959/1080p.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__content fade-in-up delay-1">
+        <p class="eyebrow">Location de véhicules & articles</p>
+        <h1>Voyagez librement avec un choix adapté à vos besoins</h1>
+        <p>Réservez rapidement et découvrez nos modèles Volkswagen, Dacia et Opel avec des offres flexibles.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#categories">Explorer</a>
+          <a class="btn btn-secondary" href="#featured">Nos meilleurs choix</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section categories fade-in-up delay-2">
+      <div class="section-head">
+        <p class="section-label">Catégories principales</p>
+        <h2>Choisissez votre marque</h2>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-category="all">
+          <span>Tous les véhicules</span>
+          <small>Voir tous nos modèles</small>
+        </button>
+        <button class="category-card" data-category="vw">
+          <span>Volkswagen</span>
+          <small>Modèles confortables et modernes</small>
+        </button>
+        <button class="category-card" data-category="dacia">
+          <span>Dacia</span>
+          <small>Économique et pratique</small>
+        </button>
+        <button class="category-card" data-category="opel">
+          <span>Opel</span>
+          <small>Stylé et fiable</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="section search-section fade-in-up delay-3">
+      <div class="section-head">
+        <p class="section-label">Recherche</p>
+        <h2>Rechercher un véhicule</h2>
+      </div>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Rechercher par titre ou description...">
+      </div>
+    </section>
+
+    <section id="featured" class="section featured fade-in-up delay-4">
+      <div class="section-head">
+        <p class="section-label">Articles</p>
+        <h2>Nos véhicules disponibles</h2>
+      </div>
+      <div class="cards-grid" id="itemsGrid"></div>
+    </section>
+
+    <section class="section add-vehicle fade-in-up delay-5">
+      <div class="section-head">
+        <p class="section-label">Administration</p>
+        <h2>Ajouter un véhicule</h2>
+      </div>
+      <form id="addVehicleForm" class="add-form">
+        <div class="form-group">
+          <label for="title">Titre</label>
+          <input type="text" id="title" required>
+        </div>
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="price">Prix (MAD / jour)</label>
+          <input type="text" id="price" required>
+        </div>
+        <div class="form-group">
+          <label for="category">Marque</label>
+          <select id="category" required>
+            <option value="vw">Volkswagen</option>
+            <option value="dacia">Dacia</option>
+            <option value="opel">Opel</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="subCategory">Modèle</label>
+          <select id="subCategory" required>
+            <option value="golf">Golf</option>
+            <option value="tiguan">Tiguan</option>
+            <option value="log">Logan</option>
+            <option value="duster">Duster</option>
+            <option value="corsa">Corsa</option>
+            <option value="crossland">Crossland</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="media">Image ou Vidéo</label>
+          <input type="file" id="media" accept="image/*,video/*" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Ajouter</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer fade-in-up delay-5">
+    <p>© 2026 AutoLoc — Location de véhicules et matériel. Contactez-nous sur WhatsApp.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
